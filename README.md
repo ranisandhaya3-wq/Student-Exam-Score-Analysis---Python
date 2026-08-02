@@ -26,6 +26,11 @@ Handled missing values across categorical columns (such as EthnicGroup, ParentEd
 Cleaned formatting and dropped redundant index columns (Unnamed: 0) to optimize the DataFrame for aggregation.  
 
 
+## Conclusion
+
+This project demonstrates how Python can be used to transform raw educational data into meaningful insights. Through data cleaning, exploratory analysis, and visualization, it highlights the influence of demographic, family, and lifestyle factors on student performance. The project showcases essential data analytics skills, including preprocessing, statistical analysis, and storytelling with data, making it a valuable addition to a data analytics portfolio.
+
+
 
 
 
