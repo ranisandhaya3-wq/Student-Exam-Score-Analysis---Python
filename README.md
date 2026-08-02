@@ -27,6 +27,12 @@ Cleaned formatting and dropped redundant index columns (Unnamed: 0) to optimize 
 
 
 
+https://github.com/ranisandhaya3-wq/Student-Exam-Score-Analysis---Python/blob/main/Screenshot%202026-08-02%20112112.png
+
+
+
+
+
 
 
 
